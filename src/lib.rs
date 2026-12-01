@@ -5,6 +5,7 @@
 //! handling archive-specific logic, and a top-level entry point which configures
 //! logging and walks a directory recursively.
 
+//! EXTERNAL REQUIREMENTS: tesseract, pdfinfo (x-pdf)
 
 use anyhow::{Error, bail};
 use calamine::{open_workbook_auto, DataType, Reader};
